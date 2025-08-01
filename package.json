@@ -1,0 +1,51 @@
+{
+    "name": "nestjs-mcp-confluence",
+    "version": "1.0.0",
+    "description": "MCP en NestJS para documentar proyectos y publicarlos en Confluence",
+    "scripts": {
+        "start": "nest start",
+        "start:dev": "nest start --watch",
+        "test": "jest",
+        "test:watch": "jest --watch"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "@nestjs/common": "^11.1.5",
+        "@nestjs/config": "^4.0.2",
+        "@nestjs/core": "^11.1.5",
+        "@nestjs/platform-express": "^11.1.5",
+        "axios": "^1.5.0",
+        "class-transformer": "^0.5.1",
+        "class-validator": "^0.14.2",
+        "marked": "^9.0.0",
+        "reflect-metadata": "^0.1.13",
+        "rxjs": "^7.8.0"
+    },
+    "devDependencies": {
+        "@nestjs/cli": "^11.0.10",
+        "@nestjs/schematics": "^11.0.7",
+        "@nestjs/testing": "^11.1.5",
+        "@types/jest": "^30.0.0",
+        "@types/multer": "^2.0.0",
+        "jest": "^30.0.5",
+        "ts-jest": "^29.4.0",
+        "typescript": "^5.0.0"
+    },
+    "jest": {
+        "moduleFileExtensions": [
+            "js",
+            "json",
+            "ts"
+        ],
+        "rootDir": "src",
+        "testRegex": ".*\\.spec\\.ts$",
+        "transform": {
+            "^.+\\.(t|j)s$": "ts-jest"
+        },
+        "collectCoverageFrom": [
+            "**/*.(t|j)s"
+        ],
+        "coverageDirectory": "../coverage",
+        "testEnvironment": "node"
+    }
+}
